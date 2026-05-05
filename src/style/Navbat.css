@@ -1,0 +1,77 @@
+body {
+  background: #0f172a;
+}
+
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  font-family: sans-serif;
+  color: white;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.current {
+  border-left: 5px solid #22c55e;
+}
+
+.name {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.empty {
+  color: #94a3b8;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.next {
+  background: #3b82f6;
+  color: white;
+}
+
+.next:hover {
+  background: #2563eb;
+}
+
+.finish {
+  background: #22c55e;
+  color: white;
+}
+
+.finish:hover {
+  background: #16a34a;
+}
+
+.queueItem {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid #334155;
+}
+
+.phone {
+  color: #38bdf8;
+}
